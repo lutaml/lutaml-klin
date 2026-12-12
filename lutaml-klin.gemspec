@@ -35,8 +35,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "liquid", "~> 5"
-  spec.add_dependency "lutaml"
-  spec.add_dependency "lutaml-model", "~> 0.8.156"
+  spec.add_dependency "lutaml", "~> 0.12.0"
   spec.add_dependency "lutaml-xsd"
   spec.add_dependency "moxml"
   spec.add_dependency "sqlite3"
